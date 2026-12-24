@@ -1,7 +1,7 @@
 # Journal
-Made by: @schproessling 
-Repository link: https://github.com/Schproessling/Hydro-3D-Printer/edit/main/JOURNAL.md 
-Total hours so far: 19 
+Made by: @schproessling
+Repository link: https://github.com/Schproessling/Hydro-3D-Printer/edit/main/JOURNAL.md
+Total hours so far: 19
 
 - [x] I have a 3D printer or will be getting one before March 21st
 
