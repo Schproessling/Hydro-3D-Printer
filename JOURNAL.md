@@ -1,8 +1,8 @@
 # Journal
 Made by: @schproessling
 Repository link: https://github.com/Schproessling/Hydro-3D-Printer/edit/main/JOURNAL.md
-Total hours so far: 19
-
+Total hours so far: 
+30
 - [x] I have a 3D printer or will be getting one before March 21st
 
 - 20.12.2026: I saw infill in Slack and got the idea of a water-bottle-sized travel 3D printer (with a polar design and a hard-mounted extruder). This is actuly my first hardwaere project so this'll be fun
