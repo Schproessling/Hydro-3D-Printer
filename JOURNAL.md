@@ -12,3 +12,5 @@ Total hours so far: 19
 - 23.12.2026: I tryed to start with the CAD model (I realy dont know anything about CAD).
 
 - 24.12.2026: I drew a sketch of the print head and that stuf and did a bit more CAD modeling.
+
+- 28.12.2026: I did some more CAD modeling. I worked on the stuf to move the hotend 
