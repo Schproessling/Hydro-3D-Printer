@@ -14,3 +14,5 @@ Total hours so far:
 - 24.12.2026: I drew a sketch of the print head and that stuf and did a bit more CAD modeling.
 
 - 28.12.2026: I did some more CAD modeling. I worked on the stuf to move the hotend 
+
+- 00:00 between the 1.1.2027 and the 2.1.2027: a quick Sketch of a Part I randomly thought of (only around 3min)
